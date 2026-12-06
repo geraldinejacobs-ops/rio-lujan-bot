@@ -1,4 +1,11 @@
 {
-  "verificado": "2026-12-06T10:00:00.000Z",
-  "avisos": []
+  "verificado": "2026-12-06T18:00:00.000Z",
+  "avisos": [
+    {
+      "titulo": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: A. Gonzales Chaves - Gral Alvarado - Loberia - Necochea - San Cayetano - Tres Arroyos.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_06_1843_cap_es.xml",
+      "fecha": ""
+    }
+  ]
 }
