@@ -1,10 +1,10 @@
 {
-  "verificado": "2026-12-07T00:00:00.000Z",
+  "verificado": "2026-12-07T09:00:00.000Z",
   "avisos": [
     {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear.SAN LUIS: Gdor Dupuy - Juan M. de Pueyrredon.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_06_2349_cap_es.xml",
+      "titulo": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Ayacucho - Junin - Ldor Gral San Martin.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_0804_cap_es.xml",
       "fecha": ""
     }
   ]
