@@ -1,10 +1,64 @@
 {
-  "verificado": "2026-12-07T09:00:00.000Z",
+  "verificado": "2026-12-07T22:00:00.000Z",
   "avisos": [
     {
-      "titulo": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Ayacucho - Junin - Ldor Gral San Martin.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_0804_cap_es.xml",
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Ischilin - Rio Seco - Totoral - Tulumba.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_2237_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Gral San Martin - Punilla - Rio Cuarto - Rio Segundo - Santa Maria - Tercero Arriba.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_2136_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: Gral Belgrano.CORDOBA: Cruz del Eje - Minas.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_2230_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Las Heras - Lavalle.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_2126_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: Gral Juan F. Quiroga - Gral Ocampo - Rosario V. Penaloza.SAN JUAN: Valle Fertil.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_2117_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Cruz del Eje - Ischilin - Punilla - Totoral - Tulumba.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_2115_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear - San Rafael.SAN LUIS: Gdor Dupuy - Juan M. de Pueyrredon.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_2102_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: Gral Ocampo - Gral San Martin - Rosario V. Penaloza.CORDOBA: Minas - Pocho.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_2055_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Gral Lopez.CORDOBA: Marcos Juarez - Pres Roque S. Pena - Union.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_2051_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Rosario - San Lorenzo.ENTRE RIOS: Diamante - Victoria.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_07_2042_cap_es.xml",
       "fecha": ""
     }
   ]
