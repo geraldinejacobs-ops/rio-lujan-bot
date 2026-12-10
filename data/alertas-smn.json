@@ -1,16 +1,10 @@
 {
-  "verificado": "2026-12-09T18:00:00.000Z",
+  "verificado": "2026-12-10T07:00:00.000Z",
   "avisos": [
     {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Necochea - San Cayetano.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_09_1815_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Concepcion - Curuzu Cuatia - Ituzaingo - Mercedes - Paso de los Libres - San Martin.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_09_1731_cap_es.xml",
+      "titulo": "LLUVIAS INTENSAS",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Ayacucho - Balcarce - Gral Alvarado - Gral Guido - Gral J Madariaga - Gral Pueyrredon - Loberia - Maipu - Mar Chiquita - Tandil - Villa Gesell.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_10_0459_cap_es.xml",
       "fecha": ""
     }
   ]
