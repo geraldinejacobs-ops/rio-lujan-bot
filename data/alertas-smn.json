@@ -1,10 +1,22 @@
 {
-  "verificado": "2026-12-10T07:00:00.000Z",
+  "verificado": "2026-12-11T00:00:00.000Z",
   "avisos": [
     {
-      "titulo": "LLUVIAS INTENSAS",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Ayacucho - Balcarce - Gral Alvarado - Gral Guido - Gral J Madariaga - Gral Pueyrredon - Loberia - Maipu - Mar Chiquita - Tandil - Villa Gesell.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_10_0459_cap_es.xml",
+      "titulo": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: La Paz - Lavalle.SAN LUIS: Belgrano - Juan M. de Pueyrredon.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_11_0035_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Gral Jose de S. Martin - Oran - Rivadavia.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_10_2317_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Pilagas - Pilcomayo.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_10_2247_cap_es.xml",
       "fecha": ""
     }
   ]
