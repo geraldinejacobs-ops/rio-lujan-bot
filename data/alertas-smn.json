@@ -1,4 +1,11 @@
 {
-  "verificado": "2026-12-11T15:00:00.000Z",
-  "avisos": []
+  "verificado": "2026-12-12T07:00:00.000Z",
+  "avisos": [
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear - San Rafael.LA PAMPA: Chical Co.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_0710_cap_es.xml",
+      "fecha": ""
+    }
+  ]
 }
