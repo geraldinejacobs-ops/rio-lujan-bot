@@ -13,27 +13,27 @@
     {
       "estacion": "Puente Ruta Nac. 6",
       "valor_m": 0.05,
-      "fecha": "2026-12-13T19:45:00",
+      "fecha": "2026-12-14T07:15:00",
       "tendencia": "estable"
     },
     {
       "estacion": "Puente Olivera",
-      "valor_m": 0.28,
-      "fecha": "2026-12-13T19:45:00",
+      "valor_m": 0.27,
+      "fecha": "2026-12-14T07:15:00",
       "tendencia": "estable"
     },
     {
       "estacion": "Puente Ruta Nac. 9",
-      "valor_m": 0.56,
-      "fecha": "2026-12-13T19:30:00",
+      "valor_m": 0.55,
+      "fecha": "2026-12-14T07:15:00",
       "tendencia": "estable"
     },
     {
       "estacion": "Puente Ruta Nac. 8",
-      "valor_m": 0.26,
-      "fecha": "2026-12-13T19:45:00",
+      "valor_m": 0.21,
+      "fecha": "2026-12-14T07:15:00",
       "tendencia": "estable"
     }
   ],
-  "actualizado": "2026-12-13T23:08:39.024Z"
+  "actualizado": "2026-12-14T10:44:11.449Z"
 }
