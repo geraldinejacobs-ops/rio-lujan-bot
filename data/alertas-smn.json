@@ -1,10 +1,10 @@
 {
-  "verificado": "2026-12-17T00:00:00.000Z",
+  "verificado": "2026-12-17T05:00:00.000Z",
   "avisos": [
     {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: La Paz - San Rafael.SAN LUIS: Juan M. de Pueyrredon.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_16_2341_cap_es.xml",
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Ayacucho - Belgrano - Cnel Pringles - Juan M. de Pueyrredon - Ldor Gral San Martin.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_17_0458_cap_es.xml",
       "fecha": ""
     }
   ]
