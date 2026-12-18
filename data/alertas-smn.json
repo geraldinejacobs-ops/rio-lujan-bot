@@ -1,76 +1,46 @@
 {
-  "verificado": "2026-12-18T18:00:00.000Z",
+  "verificado": "2026-12-18T22:00:00.000Z",
   "avisos": [
     {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Gral Lavalle - Partido de la Costa - Tordillo.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1737_cap_es.xml",
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Avellaneda - Figueroa - Juan F. Ibarra - Robles - San Martin - Sarmiento.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2117_cap_es.xml",
       "fecha": ""
     },
     {
       "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Gral Alvear - Ituzaingo - San Martin - San Miguel - Santo Tome.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1719_cap_es.xml",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Ischilin - Rio Seco - Sobremonte - Tulumba.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2112_cap_es.xml",
       "fecha": ""
     },
     {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya - Ojo de Agua.CATAMARCA: La Paz.CORDOBA: Cruz del Eje - Ischilin - Rio Seco - Sobremonte - Tulumba.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1710_cap_es.xml",
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Gral Guido - Gral J Madariaga - Maipu.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2201_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Formosa - Laishi - Pirane.CHACO: Bermejo - Ldor Gral S. Martin.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2154_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Ayacucho - Belgrano - Junin - Ldor Gral San Martin.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2032_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Berisso - Brandsen - Ensenada - La Plata - San Vicente.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2122_cap_es.xml",
       "fecha": ""
     },
     {
       "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: Tapenaga.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1808_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: Bermejo - San Fernando.SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Beron de Astrada - Concepcion - Corrientes - Empedrado - Gral Paz - Itati - Ituzaingo - Mburucuya - Mercedes - Saladas - San Cosme - San Luis del Palmar - San Martin - San Miguel - San Roque.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1702_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: La Plata - Magdalena.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1755_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Concepcion - Empedrado - Gral Paz - Mburucuya - San Luis del Palmar - San Miguel.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1754_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Ayacucho - Dolores - Gral Guido - Gral J Madariaga - Gral Lavalle - Maipu - Mar Chiquita - Partido de la Costa - Pinamar - Tordillo.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1650_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Dolores - Gral Guido - Pila.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1748_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Concepcion - Gral Alvear - Ituzaingo - Mercedes - San Martin - Santo Tome.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1747_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: San Fernando - Tapenaga.SANTA FE: Gral Obligado - Vera.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1743_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Chascomus.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1723_cap_es.xml",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Formosa - Laishi - Pirane.CHACO: Bermejo - Ldor Gral S. Martin.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2119_cap_es.xml",
       "fecha": ""
     }
   ]
