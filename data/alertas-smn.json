@@ -1,4 +1,11 @@
 {
-  "verificado": "2026-12-20T14:00:00.000Z",
-  "avisos": []
+  "verificado": "2026-12-20T18:00:00.000Z",
+  "avisos": [
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Ayacucho - Balcarce - Gral Guido - Maipu - Mar Chiquita.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_1819_cap_es.xml",
+      "fecha": ""
+    }
+  ]
 }
