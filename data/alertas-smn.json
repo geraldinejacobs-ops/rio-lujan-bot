@@ -1,10 +1,10 @@
 {
-  "verificado": "2026-12-21T07:00:00.000Z",
+  "verificado": "2026-12-21T16:00:00.000Z",
   "avisos": [
     {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Gral Lopez.BUENOS AIRES: Colon - Gral Arenales - L. N. Alem - Rojas.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_21_0601_cap_es.xml",
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Gral Roca - Pres Roque S. Pena.BUENOS AIRES: Carlos Tejedor - Florentino Ameghino - Gral Villegas - Rivadavia.LA PAMPA: Chapaleufu - Realico.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_21_1617_cap_es.xml",
       "fecha": ""
     }
   ]
