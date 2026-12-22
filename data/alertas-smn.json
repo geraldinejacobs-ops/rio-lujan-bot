@@ -1,34 +1,16 @@
 {
-  "verificado": "2026-12-22T11:00:00.000Z",
+  "verificado": "2026-12-22T18:00:00.000Z",
   "avisos": [
     {
       "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: MISIONES: 25 de Mayo - Apostoles - Cainguas - Candelaria - Concepcion - Guarani - Ldor Gral San Martin - Leandro N. Alem - Montecarlo - Obera - Posadas - San Ignacio - San Javier - San Pedro.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1104_cap_es.xml",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - San Martin.CORDOBA: San Justo.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1805_cap_es.xml",
       "fecha": ""
     },
     {
       "titulo": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Rivadavia.SANTA FE: 9 de Julio - Castellanos - Gral Obligado - Las Colonias - San Cristobal - San Javier - San Justo - Vera.CORDOBA: San Justo.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1004_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Gral Obligado - Vera.CORRIENTES: Bella Vista - Concepcion - Curuzu Cuatia - Goya - Lavalle - Mercedes - Saladas - San Roque.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0955_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Rivadavia.SANTA FE: San Cristobal.CORDOBA: San Justo - Tulumba.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1040_cap_es.xml",
-      "fecha": ""
-    },
-    {
-      "titulo": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Beron de Astrada - Concepcion - Gral Alvear - Gral Paz - Ituzaingo - Mburucuya - Mercedes - San Martin - San Miguel - Santo Tome.MISIONES: Apostoles.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0935_cap_es.xml",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Javier - San Justo.CORRIENTES: Esquina.CORDOBA: San Justo.ENTRE RIOS: La Paz.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1611_cap_es.xml",
       "fecha": ""
     }
   ]
