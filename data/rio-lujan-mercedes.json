@@ -6,34 +6,34 @@
   "otras_estaciones": [
     {
       "estacion": "Puente Jáuregui",
-      "valor_m": 0.2,
-      "fecha": "2026-12-22T18:00:00",
+      "valor_m": 0.19,
+      "fecha": "2026-12-22T22:00:00",
       "tendencia": "subiendo"
     },
     {
       "estacion": "Puente Ruta Nac. 6",
       "valor_m": 0.05,
-      "fecha": "2026-12-22T18:00:00",
+      "fecha": "2026-12-22T22:15:00",
       "tendencia": "estable"
     },
     {
       "estacion": "Puente Olivera",
-      "valor_m": 0.28,
-      "fecha": "2026-12-22T18:00:00",
+      "valor_m": 0.27,
+      "fecha": "2026-12-22T22:15:00",
       "tendencia": "estable"
     },
     {
       "estacion": "Puente Ruta Nac. 9",
       "valor_m": 0.49,
-      "fecha": "2026-12-22T18:00:00",
+      "fecha": "2026-12-22T22:15:00",
       "tendencia": "estable"
     },
     {
       "estacion": "Puente Ruta Nac. 8",
-      "valor_m": 0.25,
-      "fecha": "2026-12-22T18:00:00",
+      "valor_m": 0.24,
+      "fecha": "2026-12-22T22:15:00",
       "tendencia": "estable"
     }
   ],
-  "actualizado": "2026-12-22T21:27:32.774Z"
+  "actualizado": "2026-12-23T01:37:23.087Z"
 }
