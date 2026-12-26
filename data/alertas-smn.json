@@ -1,28 +1,34 @@
 {
-  "verificado": "2026-12-26T01:00:00.000Z",
+  "verificado": "2026-12-26T07:00:00.000Z",
   "avisos": [
     {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Gral Pedernera - Juan M. de Pueyrredon.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0036_cap_es.xml",
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: San Javier - San Justo - Vera.CORRIENTES: Curuzu Cuatia - Esquina - Goya - Mercedes - Monte Caseros - Paso de los Libres - Sauce.ENTRE RIOS: Concordia - Federacion - Federal - La Paz - S. J. de Feliciano.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0648_cap_es.xml",
       "fecha": ""
     },
     {
       "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Colon - Cordoba - Punilla - Rio Primero - Rio Segundo - San alberto - Santa Maria - Tercero Arriba.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2340_cap_es.xml",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Aguirre - Atamisqui - Avellaneda - Banda - Belgrano - Choya - Gral Taboada - Guasayan - Juan F. Ibarra - Loreto - Rio Hondo - Robles - Salavina - San Martin - Sarmiento - Sgo del Estero - Silipica.TUCUMAN: Graneros.CATAMARCA: Santa Rosa.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0632_cap_es.xml",
       "fecha": ""
     },
     {
       "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Carlos Casares - Carlos Tejedor - Daireaux - Florentino Ameghino - Gral Villegas - Hipolito Yrigoyen - Lincoln - Pehuajo - Pellegrini - Rivadavia - Trenque Lauquen - Tres Lomas.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2304_cap_es.xml",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Atamisqui - Choya - Loreto - Ojo de Agua - Quebrachos.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0552_cap_es.xml",
       "fecha": ""
     },
     {
-      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
-      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Chascomus - Magdalena - Punta Indio.RIO DE LA PLATA: Rio de la Plata Exterior.",
-      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0001_cap_es.xml",
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Aguirre - Atamisqui - Avellaneda - Belgrano - Mitre - Ojo de Agua - Quebrachos - Rivadavia - Salavina.SANTA FE: 9 de Julio - San Cristobal.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0514_cap_es.xml",
+      "fecha": ""
+    },
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya.CATAMARCA: La Paz.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0511_cap_es.xml",
       "fecha": ""
     }
   ]
