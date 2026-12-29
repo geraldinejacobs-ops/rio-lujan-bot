@@ -1,4 +1,11 @@
 {
-  "verificado": "2026-12-29T04:00:00.000Z",
-  "avisos": []
+  "verificado": "2026-12-29T12:00:00.000Z",
+  "avisos": [
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Beron de Astrada - Gral Paz - Ituzaingo - San Martin - San Miguel - Santo Tome.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_1214_cap_es.xml",
+      "fecha": ""
+    }
+  ]
 }
