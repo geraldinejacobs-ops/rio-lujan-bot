@@ -1,4 +1,11 @@
 {
-  "verificado": "2027-01-01T12:00:00.000Z",
-  "avisos": []
+  "verificado": "2027-01-01T20:00:00.000Z",
+  "avisos": [
+    {
+      "titulo": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO",
+      "descripcion": "Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Malargue.NEUQUEN: Pehuenche.",
+      "link": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_01_1922_cap_es.xml",
+      "fecha": ""
+    }
+  ]
 }
