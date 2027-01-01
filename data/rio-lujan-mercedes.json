@@ -1,39 +1,39 @@
 {
   "estacion": "Río Luján en Mercedes - Puente Manuel J. García",
-  "valor_m": 0.94,
-  "tendencia": "estable",
-  "fecha": "2026-12-31T18:20:00",
+  "valor_m": 0.96,
+  "tendencia": "bajando",
+  "fecha": "2027-01-01T09:20:00",
   "otras_estaciones": [
     {
       "estacion": "Puente Jáuregui",
-      "valor_m": 0.09,
-      "fecha": "2027-01-01T00:00:00",
+      "valor_m": 0.08,
+      "fecha": "2027-01-01T09:00:00",
       "tendencia": "estable"
     },
     {
       "estacion": "Puente Ruta Nac. 6",
       "valor_m": 0.05,
-      "fecha": "2027-01-01T00:45:00",
+      "fecha": "2027-01-01T09:30:00",
       "tendencia": "estable"
     },
     {
       "estacion": "Puente Olivera",
-      "valor_m": 0.22,
-      "fecha": "2027-01-01T00:45:00",
+      "valor_m": 0.23,
+      "fecha": "2027-01-01T09:15:00",
       "tendencia": "estable"
     },
     {
       "estacion": "Puente Ruta Nac. 9",
-      "valor_m": 0.57,
-      "fecha": "2026-12-31T23:00:00",
+      "valor_m": 0.7,
+      "fecha": "2027-01-01T08:15:00",
       "tendencia": "bajando"
     },
     {
       "estacion": "Puente Ruta Nac. 8",
       "valor_m": 0.15,
-      "fecha": "2027-01-01T00:45:00",
+      "fecha": "2027-01-01T09:30:00",
       "tendencia": "estable"
     }
   ],
-  "actualizado": "2027-01-01T04:02:43.536Z"
+  "actualizado": "2027-01-01T12:47:53.881Z"
 }
